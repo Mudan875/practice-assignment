@@ -89,23 +89,18 @@ Element
 Value
 
 Forest green
-
 #1F4D3A
 
 Warm orange
-
 #F28C28
 
 Light cream
-
 #F7F0E3
 
 White
-
 #FFFFFF
 
 Main text
-
 #222222
 
 Heading font
@@ -142,7 +137,6 @@ Keep text readable and contrast sufficient.
 
 Make buttons and links easy to activate on mobile.
 
-Reference: https://www.w3.org/TR/wcag/
 
 Responsive design
 
